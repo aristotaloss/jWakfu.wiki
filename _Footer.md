@@ -1,0 +1,1 @@
+*Wakfu is property of Ankama Games. I own nothing. I do this for fun and because it's my passion to reverse engineer games and protocols.*
