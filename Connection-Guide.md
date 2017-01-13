@@ -9,7 +9,7 @@ The configuration file provides various keys that you won't need to change excep
 To edit the endpoint, you'll have to modify the `dispatchAddresses` entry. By default, this value is `dispatch.platforms.wakfu.com:5558;80`. This defines a hostname with a number of ports separated by `;`. To make it connect to localhost, simply change the line to `dispatchAddresses=localhost:5558;80`.
 
 ## Avoiding updater overwrites
-When you launch the Wakfu game updater, it'll overwrite the edited configuration file. To avoid that, copy `config.properties` to `config-local.properties` and edit that file as described in [Changing the host].
+When you launch the Wakfu game updater, it'll overwrite the edited configuration file. To avoid that, copy `config.properties` to `config-local.properties` and edit that file as described in **Changing the host**.
 
 To run Wakfu with your custom `config-local.properties`, you'll have to modify the run script. On Windows, you can find `win32.bat` and `win64.bat` in the `./game` folder relative to the installation path. These two look like this:
 
